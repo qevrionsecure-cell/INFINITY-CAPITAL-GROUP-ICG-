@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Espace membre - ICG</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site">
+    <span class="brand">INFINITY CAPITAL GROUP</span>
+    <nav><button id="logout" class="btn-secondary" style="width:auto;margin:0;padding:6px 12px;">Se déconnecter</button></nav>
+  </header>
+  <main class="wide">
+    <div class="card">
+      <h1>Bonjour <span id="member-name"></span></h1>
+      <p>Identifiant : <span id="member-code" class="code"></span></p>
+      <p>Votre code de parrainage : <span id="referral-code" class="code"></span></p>
+      <p>Votre lien personnel : <span id="referral-link" class="code"></span></p>
+    </div>
+    <div class="grid">
+      <div class="card stat"><div class="label">Solde disponible</div><div id="balance-available" class="value">—</div></div>
+      <div class="card stat"><div class="label">Capital investi</div><div id="balance-invested" class="value">—</div></div>
+      <div class="card stat"><div class="label">Montant bloqué (retrait en cours)</div><div id="balance-held" class="value">—</div></div>
+    </div>
+    <div id="msg" class="message" hidden></div>
+  </main>
+  <script src="config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/espace-membre.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Inscription - ICG</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site"><a class="brand" href="index.html" style="text-decoration:none">INFINITY CAPITAL GROUP</a></header>
+  <main>
+    <div class="card">
+      <h1>Inscription</h1>
+      <p>Un code de parrainage valide est obligatoire.</p>
+      <form id="form-inscription">
+        <label for="referral">Code de parrainage</label>
+        <input id="referral" type="text" required maxlength="32" autocomplete="off">
+        <label for="full-name">Nom complet</label>
+        <input id="full-name" type="text" required minlength="2" maxlength="100" autocomplete="name">
+        <label for="phone">Téléphone (Mobile Money)</label>
+        <input id="phone" type="tel" maxlength="30" autocomplete="tel">
+        <label for="email">Adresse e-mail</label>
+        <input id="email" type="email" required autocomplete="email">
+        <label for="password">Mot de passe (10 caractères minimum)</label>
+        <input id="password" type="password" required minlength="10" maxlength="72" autocomplete="new-password">
+        <label for="password-confirm">Confirmer le mot de passe</label>
+        <input id="password-confirm" type="password" required minlength="10" maxlength="72" autocomplete="new-password">
+        <button type="submit">Créer mon compte</button>
+      </form>
+      <div id="msg" class="message" hidden></div>
+    </div>
+  </main>
+  <script src="assets/js/inscription.js"></script>
+</body>
+</html>

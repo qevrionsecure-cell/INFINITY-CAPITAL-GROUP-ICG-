@@ -1,0 +1,11 @@
+{
+  "name": "INFINITY CAPITAL GROUP (ICG)",
+  "short_name": "ICG",
+  "description": "Ensemble, construisons une richesse sans limites.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0B1F3A",
+  "lang": "fr",
+  "icons": []
+}
